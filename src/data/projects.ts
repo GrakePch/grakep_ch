@@ -24,7 +24,7 @@ export const projects: Project[] = [
       zh: "用图标区分附魔！原版可用！附魔书还有3D模型！",
     },
     startDate: "2025-03",
-    endDate: "2025-05",
+    endDate: "2025-12",
     links: [
       ["Modrinth", "https://modrinth.com/resourcepack/iconic-enchantments-3d"],
       ["红石中继站", "https://www.mczwlt.net/resource/8sw1n42m"],
@@ -44,8 +44,8 @@ export const projects: Project[] = [
       zh: "完美对角线铁轨",
     },
     description: {
-      en: "65k downloads! Curved rails now go 45 degrees straight! Minecarts now run smoothly on continuous curved rails!",
-      zh: "6.5万下载！将弯道铁轨掰成45度直线！矿车可以在连续弯道上流畅运行啦！",
+      en: "118k downloads! Curved rails now go 45 degrees straight! Minecarts now run smoothly on continuous curved rails!",
+      zh: "11.8万下载！将弯道铁轨掰成45度直线！矿车可以在连续弯道上流畅运行啦！",
     },
     startDate: "2024-02",
     endDate: "2025-03",
@@ -94,15 +94,16 @@ export const projects: Project[] = [
       zh: "为您在Minecraft中提供分钟级精准的报时！",
     },
     startDate: "2024-03",
-    endDate: "2024-03",
+    endDate: "2026-02",
+    thumbnail: "/images/accurate-clock.webp",
     links: [
       ["Modrinth", "https://modrinth.com/resourcepack/accurate-clock"],
       ["MineBBS", "https://www.minebbs.com/resources/7564/"],
     ],
     role: { en: "Creator", zh: "创建者" },
     status: {
-      en: "Release 1.1",
-      zh: "正式版 1.1",
+      en: "Release 2.0",
+      zh: "正式版 2.0",
     },
     tags: ["minecraft", "resourcepack"],
   },
@@ -149,6 +150,30 @@ export const projects: Project[] = [
       zh: "正式版 1.0",
     },
     tags: ["minecraft", "resourcepack"],
+  },
+  {
+    id: "storagedrawers-visual-tweaks",
+    title: {
+      en: "Storage Drawers Visual Tweaks",
+      zh: "储物抽屉视觉微调",
+    },
+    description: {
+      en: "Renders Storage Drawers drawer front items as 3D items (like vanilla item frames) instead of flat sprites.",
+      zh: "将储物抽屉（Storage Drawers）抽屉面板上显示的物品渲染为3D物品（类似原版物品展示框），而非平面贴图。",
+    },
+    startDate: "2026-08",
+    endDate: "2026-08",
+    thumbnail: "/images/storagedrawers-visual-tweaks.webp",
+    links: [
+      ["Modrinth", "https://modrinth.com/mod/storagedrawers-visual-tweaks"],
+      ["github", "https://github.com/GrakePch/Storage-Drawers-Visual-Tweaks"],
+    ],
+    role: { en: "Creator", zh: "创建者" },
+    status: {
+      en: "Beta 0.1.0",
+      zh: "Beta 0.1.0",
+    },
+    tags: ["minecraft"],
   },
   {
     id: "minecraft-alter",
