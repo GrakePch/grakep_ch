@@ -465,6 +465,24 @@ export const projects: Project[] = [
   },
   // Star Citizen
   {
+    id: "scmdi",
+    title: { en: "SCMDI", zh: "SCMDI" },
+    description: {
+      en: "An SVG icon library for Star Citizen covering flight, components, targeting and more. Search, preview, and download icons online, or use the npm package with @mdi/react.",
+      zh: "《星际公民》SVG 图标库，涵盖飞行、飞船组件、目标锁定等内容。支持在线搜索、预览和下载，并提供兼容 @mdi/react 的 npm 包。",
+    },
+    startDate: "2026-11",
+    endDate: "2026-11",
+    thumbnail: "/images/scmdi.png",
+    links: [
+      ["website", "https://scmdi.grakepch.com/"],
+      ["npm", "https://www.npmjs.com/package/@grakepch/scmdi"],
+    ],
+    role: { en: "Designer, Developer", zh: "设计、开发" },
+    status: { en: "Released", zh: "已发布" },
+    tags: ["star_citizen", "web_dev"],
+  },
+  {
     id: "sc-fancy-keybinding-visualizer",
     title: { en: "Fancy Keybinding Visualizer", zh: "星际公民键位可视化（新版）" },
     description: {
